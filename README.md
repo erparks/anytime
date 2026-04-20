@@ -1,2 +1,2 @@
-# Example
-An example greeter plugin
+# Anytime
+An anytime greeter plugin
